@@ -277,6 +277,8 @@ max-width:500px;
     display:flex;
 	justify-content:center;
 	padding: 18px 0px; 
+	gap:8px;
+	
   }
   
 .articlesdiv .leftcolumn,
@@ -284,7 +286,9 @@ max-width:500px;
 .articlesdiv .rightcolumn {
   flex: 1 1 320px;
   max-width: 340px;
+  justify-content:center;
   text-align: center;
+  border:2px solid #c6c3c6;
 }
 .imagetop img{
   display: block;
@@ -292,6 +296,7 @@ max-width:500px;
   max-width: 320px;
   height: 300px;
   object-fit: cover;
+  margin:0 auto;
 }
 .articlesdiv h4{
   font-size: 32px;
