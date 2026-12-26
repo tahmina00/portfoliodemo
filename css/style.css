@@ -1,0 +1,333 @@
+  *,
+  *::before,
+  *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    background-color: #f5f5f5;
+    font-family: "Montserrat", sans-serif;
+    overflow-x: auto;
+  }
+
+  .page-container {
+	  width: 100%;
+	  max-width: 1440px;
+	  margin: 0 auto;
+	  background-color: #fff;
+	}
+
+  .navbar {
+    width: 1440px;
+    height: 80px;
+    padding: 20px 20px;
+    background-color: #fff;
+  }
+
+  .nav-list {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+  }
+
+  .nav-list li a {
+    display: flex;
+    align-items: center;
+    color: #282828;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1;
+    padding: 12px 16px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .nav-list > li:first-child {
+    margin-right: auto;
+  }
+
+  .nav-list > li:first-child a {
+    color: #D34117;
+    font-weight: 600;
+    padding-left: 0;
+  }
+  .nav-list > li:last-child {
+    margin-left: auto;
+  }
+  .nav-list > li:last-child a {
+    background-color: #D34117;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 6px;
+    padding: 12px 20px;
+  }
+  
+ .banner {
+  position: relative;
+  width: 100%;
+  height: 605px;
+  overflow: hidden;
+}
+
+.banner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 26%;
+  transform: translate(-50%, -50%);
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 600;
+  text-align: center;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+.banner-text p{
+font-size: 17px;
+text-align: left;
+padding-left:11px;
+}
+  .mainmyservices{
+    display:flex-column;
+  }
+  .myservices{
+    display:flex;
+	justify-content:center;
+	padding: 8px 0px;
+	gap: 8px;
+	
+  }
+  .myservices img{
+    align-items:center;
+  }
+  .myservices h4{
+   padding-top:8px;
+  }
+  .myservices p{
+   text-align:center;
+   font-size:11px;
+   width: 180px;
+   padding-top:8px;
+   color:#282828;
+  }
+  .box{
+    width:270px;
+	height:168px;
+	border: 2px solid pink;
+	display:flex;
+	flex-direction: column;
+	justify-content:center;
+	align-items:center;
+	color:#282828;
+	padding-top:8px;
+  }
+  .whoami{
+    display: flex;
+	justify-content:center;
+	margin:0px;
+	padding: 8px 8px;
+  }
+  .whoami .left{
+    
+  }
+  .whoami .left img{
+    width:570px;
+	display:block;
+  }
+  .whoami .right{
+    width: 549px;
+	color: #282828;
+  }
+  .whoami .right h4{
+  font-size:32px;
+  padding:0px 12px;
+  }
+  .whoami .right p{
+  font-size:20px;
+  padding:12px;
+  }
+  .title{
+  font-size:32px;
+  padding:0px 12px;
+  text-align:center;
+  color: #282828;
+  }
+  .myskill{
+    display:flex-column;
+  }
+  .myskill .rowbottom{
+    display:flex;
+	justify-content:center;
+	padding: 18px 0px;
+	gap: 8px;
+	margin-top: 40px;
+  }
+  .myskill h4{
+    font-size:32px;
+  }
+  .boxskill{
+    width:270px;
+	height:168px;
+	border: 1px solid white;
+	display:flex;
+	flex-direction: column;
+	justify-content:center;
+	align-items:center;
+	color:#282828;
+	padding-top:8px;
+  }
+  .myrecentwork{
+    margin-top:40px;
+    display: flex-column;
+  }
+  .myrecentwork .rowbottom{
+    display:flex;
+	justify-content:center;
+	padding: 18px 0px;
+	gap: 8px; 
+  }
+  .myrecentwork img{
+    width:368px;
+	height:565px;
+	border:1px solid #c3c6c3;
+	border-radius:5px;
+  }
+  .recentwork {
+  position: relative;      /* overlay ar label ei card-er bhitore thakbe */
+  width: 368px;
+  height: 565px;
+  border: 1px solid #c3c6c3;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.recentwork img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+ .recentwork::after {     /* kalo overlay */
+  content: "";
+  position: absolute;
+  inset: 0;                /* puro card dheke dey */
+  background: rgba(0, 0, 0, 0.42);
+}
+.recentwork .label {                   /* shada potti + text */
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  transform: translateY(-50%);   /* thik majhkhane ane */
+  padding: 12px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.79);
+  color: #282828;
+  z-index: 1;              /* kalo overlay-er upore rakhe */
+}
+.contactmebox{
+  width: 100%;
+  height:230px;
+  background-color:#814e30;
+  display:flex-column;
+}
+.contactinsidebox{
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  margin-top:20px;
+}
+.contactinsidebox p{
+  margin-top:40px;
+  color:#fff;
+  text-align:center;
+  width:520px;
+  align-items:center;
+  font-size:32px;
+}
+.contactinsidebox button{
+  padding: 8px;
+}
+.articlesdiv{
+  margin-top:40px;
+  display:flex-column; 
+}
+
+.articlesdiv .rowbottom{
+    display:flex;
+	justify-content:center;
+	padding: 18px 0px; 
+  }
+  
+.articlesdiv .leftcolumn,
+.articlesdiv .centercolumn,
+.articlesdiv .rightcolumn {
+  flex: 1 1 320px;
+  max-width: 340px;
+  text-align: center;
+}
+.imagetop img{
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: 300px;
+  object-fit: cover;
+}
+.articlesdiv h4{
+  font-size: 32px;
+}
+.articlesdiv p{
+  font-size: 16px;
+}
+
+.footerbox{
+  width: 100%;
+  min-height: 230px;
+  background-color: #FDD8C2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+.termsbutton{
+ 
+}
+.termsbutton ul {
+margin-top:20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.termsbutton ul li {
+  display:flex;
+  justify-content:center;
+}
+
+.termsbutton ul li a {
+  display: block;
+  color: #282828;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.termsbutton ul li a:hover {
+  background-color: #111111;
+}
