@@ -289,6 +289,7 @@ max-width:500px;
   justify-content:center;
   text-align: center;
   border:2px solid #c6c3c6;
+  padding:18px;
 }
 .imagetop img{
   display: block;
