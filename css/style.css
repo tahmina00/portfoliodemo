@@ -98,6 +98,15 @@ padding-left:11px;
 font-weight:normal;
 max-width:500px;
 }
+.banner button{
+	background-color:#D34117;
+	padding:12px;
+	color:#ffffff;
+	position: absolute;
+	margin-top:8px;
+	left: 2%;
+	cursor:pointer;
+}
   .mainmyservices{
     display:flex-column;
   }
