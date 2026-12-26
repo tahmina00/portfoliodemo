@@ -96,6 +96,8 @@
 font-size: 17px;
 text-align: left;
 padding-left:11px;
+font-weight:normal;
+max-width:500px;
 }
   .mainmyservices{
     display:flex-column;
