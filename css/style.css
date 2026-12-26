@@ -300,7 +300,9 @@ max-width:500px;
   margin:0 auto;
 }
 .articlesdiv h4{
-  font-size: 32px;
+  font-size: 24px;
+  text-align:left;
+  padding-top:8px;
 }
 .articlesdiv p{
   font-size: 16px;
